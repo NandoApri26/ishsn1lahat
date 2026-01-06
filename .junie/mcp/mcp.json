@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/anonymous200/Library/Application Support/Herd/bin/php84",
+            "args": [
+                "/Users/anonymous200/Dev/Nando/ishsn1lahat/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
